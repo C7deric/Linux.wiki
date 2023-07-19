@@ -12,4 +12,4 @@ sudo nmcli c up  eno16777736
 
 ip a show eno16777736
 
-Villabé
+cngo
