@@ -11,3 +11,5 @@ sudo nmcli c mod eno16777736 ipv4.dns 8.8.8.8
 sudo nmcli c up  eno16777736
 
 ip a show eno16777736
+
+Villabé
