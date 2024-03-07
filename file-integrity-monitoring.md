@@ -1,0 +1,7 @@
+-Openscap
+-Tripwire entreprise (populaire) 
+-Puppet (connu chez d’autres clients comme SG, BNP, Natixis)
+-Aide (populaire) 
+-Samhain
+-Ossec (déjà installé sur un nombre de machines ici )
+-AAP
